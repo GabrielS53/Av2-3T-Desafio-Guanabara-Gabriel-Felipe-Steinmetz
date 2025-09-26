@@ -1,0 +1,137 @@
+@font-face {
+    font-family: 'IDroid';
+    src: url(../fontes-projeto/fontes/idroid.otf);
+}
+
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main span {
+    font-weight: bold;
+    color: #177445;
+}
+
+header {
+    background: linear-gradient(to bottom, #2ada82, #177445);
+    padding: 0.1px;
+    display: block;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+#navbar{
+    display: flex;
+    list-style-type: none;
+}
+
+#navbar a{
+    font-size: 1rem;
+    padding: 10px 20px;
+    color: #ffffff;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#navbar a:hover {
+    background: #0fac5d;
+}
+
+#fundo {
+    background-color: #a0ffc8;
+    position: relative;
+    z-index: -10;
+}
+
+#bloco {
+    width: 70%;
+    display: flex;
+    justify-self: center;
+    background-color: white;
+    padding: 10px;
+    margin: 0 auto;
+    box-shadow: 0 0 10px black;
+    position: relative;
+    z-index: -5;
+    box-sizing: border-box;
+}
+
+#bloco img, h1, p, h2 {
+    width: 100%;
+}
+
+.idroid {
+    font-family: IDroid, sans-serif;
+    color: #12643b;
+}
+
+#h2-fundo {
+    background: linear-gradient(to right, #8effc7, #ffffff);
+    padding: 5px;
+}
+
+.video {
+    background-color: #0d4b2c;
+    text-align: center;
+    margin: 20px auto;
+}
+
+#android {
+    display: block;
+    margin: 20px auto;
+    max-width: 400px;
+    height: auto;
+}
+
+.abinhaEmbaixo {
+    width: 100%;
+    background-color: #c5ffdd;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.abinhaEmbaixo h2 {
+    background-color: #146d40;
+    color: white;
+    margin: 0;
+    padding: 10px;
+}
+
+.abinhaEmbaixo p, ul {
+    padding: 10px;
+    margin: 0;
+}
+
+.abinhaEmbaixo ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.abinhaEmbaixo ul li {
+    list-style-type: none;
+    width: 50%;
+}
+
+.abinhaEmbaixo ul li::before {
+    content: "✔ ";
+}
+
+footer {
+    background-color: #12643b;
+    padding: 0.1px;
+    color: rgb(212, 212, 212);
+    text-align: center;
+}
+
+footer span {
+    font-weight: bold;
+    color: white;
+}
